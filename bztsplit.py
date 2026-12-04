@@ -60,7 +60,7 @@ def build_parser():
     parser = argparse.ArgumentParser(
         prog="bztsplit",
         description="BZTSplit: split and join files (HJSplit compatible).")
-    parser.add_argument("-v", "--version", action="version", version="%(prog)s version 1.1")
+    parser.add_argument("-v", "--version", action="version", version="%(prog)s version 2.0.0")
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("-j", "--join", action="store_true", help="join files")
     mode.add_argument("-s", "--split", action="store_true", help="split a file")
