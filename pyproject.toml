@@ -1,25 +1,40 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "bztsplit"
 version = "2.0.0"
 description = "BZTSplit: HJSplit-compatible file splitter and joiner"
+readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "GPL-3.0-or-later" }
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [{ name = "BearZillaTech" }]
+keywords = ["split", "join", "hjsplit", "file splitter", "file joiner", "cli"]
 classifiers = [
-    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
-    "Environment :: Console",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
     "Topic :: System :: Archiving",
+    "Topic :: Utilities",
 ]
+
+[project.urls]
+Homepage = "https://github.com/BearZillaTech/BZTSplit"
+Source = "https://github.com/BearZillaTech/BZTSplit"
+Issues = "https://github.com/BearZillaTech/BZTSplit/issues"
+Changelog = "https://github.com/BearZillaTech/BZTSplit/blob/master/CHANGELOG.md"
 
 [project.optional-dependencies]
 dev = ["pytest>=7", "ruff"]
 
-# Installs an `bztsplit` command (an .exe launcher on Windows)
+# Installs a `bztsplit` command (an .exe launcher on Windows)
 [project.scripts]
 bztsplit = "bztsplit:main"
 
