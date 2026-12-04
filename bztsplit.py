@@ -15,6 +15,7 @@
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.#
 #                                                                      #
 # Copyright (C) 2026 by BearZillaTech                                  #
+# Based on OpenHJSplit - Copyright (C) 2013 by marcomg                 #
 ########################################################################
 
 import argparse
