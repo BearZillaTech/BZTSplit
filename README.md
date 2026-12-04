@@ -18,7 +18,7 @@ A graphical interface is planned for the future. For now, BZTSplit is command li
 
 ## Requirements
 
-- Python 3.9 or newer
+- Python 3.10 or newer
 - Any system that runs Python, including GNU/Linux, macOS and Windows. The test suite is run on Linux, macOS and Windows by the included GitHub Actions workflow. Other systems such as FreeBSD, NetBSD and OpenBSD should work, but are not tested.
 
 ## Installation
