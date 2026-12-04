@@ -18,24 +18,35 @@ BZTSplit is free software, licensed under the GPLv3, and written in Python 3. It
 
 A graphical interface is planned for the future. For now, BZTSplit is command line only.
 
-## Requirements
+## Installation
 
-- Python 3.10 or newer
-- Any system that runs Python, including GNU/Linux, macOS and Windows. The test suite is run on Linux, macOS and Windows by the included GitHub Actions workflow. Other systems such as FreeBSD, NetBSD and OpenBSD should work, but are not tested.
+**Option 1: install with pipx** (recommended for using the command):
 
-## **Option 1: install from PyPI** (adds a `bztsplit` command, and on Windows a `bztsplit.exe`):
+```
+pipx install bztsplit
+```
+
+[pipx](https://pipx.pypa.io/) installs command-line tools in their own isolated space, so they never clash with other Python packages on your system. This is also the way to go on recent Linux and macOS systems where `pip install` into the system Python is refused with an "externally-managed-environment" error. If you don't have pipx yet:
+
+- macOS: `brew install pipx`, then `pipx ensurepath`
+- Linux: install the `pipx` package from your distribution (for example `sudo apt install pipx`), then `pipx ensurepath`
+- Windows: `python -m pip install --user pipx`, then `python -m pipx ensurepath`
+
+Then open a new terminal window. To update later, run `pipx upgrade bztsplit`.
+
+**Option 2: install with pip:**
 
 ```
 pip install bztsplit
 ```
 
-**Option 2: install from a clone of this repository:**
+**Option 3: install from a clone of this repository:**
 
 ```
 pip install .
 ```
 
-**Option 3: run without installing.** From the project folder:
+**Option 4: run without installing.** From the project folder:
 
 ```
 python3 bztsplit.py [options] path
@@ -44,7 +55,6 @@ python3 bztsplit.py [options] path
 On Windows, use `python` instead of `python3`.
 
 The examples below use the installed `bztsplit` command.
-
 ## Quick start
 
 Split a file into 5 MiB parts:
