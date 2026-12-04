@@ -1,0 +1,78 @@
+name: Bug report
+description: Something did not work as expected
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem! Please fill in as much as you can. Remove any private
+        file names or content from what you paste below.
+  - type: input
+    id: version
+    attributes:
+      label: BZTSplit version
+      description: Run `bztsplit --version` and paste the result.
+      placeholder: bztsplit version 2.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Other (please say which below)
+    validations:
+      required: true
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      description: Run `python --version` (or `python3 --version`) and paste the result.
+      placeholder: Python 3.12.4
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How did you install it?
+      options:
+        - pipx
+        - pip
+        - From a clone of the repository
+        - Running bztsplit.py directly
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: The command you ran
+      description: The exact command, with the options you used.
+      render: shell
+      placeholder: bztsplit -s -w 5MiB movie.mkv
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Include the full error message if there was one.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: >
+        File sizes, whether the files are on a network or external drive, whether a part was
+        missing or renamed, or anything else that might help.
