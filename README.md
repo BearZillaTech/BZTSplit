@@ -1,5 +1,6 @@
 # BZTSplit
 
+[![CI](https://github.com/BearZillaTech/BZTSplit/actions/workflows/Ci.yml/badge.svg)](https://github.com/BearZillaTech/BZTSplit/actions/workflows/Ci.yml)
 A small command-line tool to **split** large files into parts and **join** them back together. It is an open source alternative to HJSplit and is compatible with it: parts are named `file.ext.001`, `file.ext.002`, and so on, so files split by HJSplit can be joined with BZTSplit and the other way around.
 
 BZTSplit is free software, licensed under the GPLv3, and written in Python 3. It has no dependencies beyond the Python standard library.
