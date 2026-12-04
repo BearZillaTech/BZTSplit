@@ -12,7 +12,8 @@
 # You should have received a copy of the GNU General Public License    #
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.#
 #                                                                      #
-# Copyright (C) 2013 by marcomg                                        #
+# Copyright (c) 2026 by BearZillaTech.                                 #
+# Based on OpenHJSplit - Copyright (C) 2013 by marcomg                 #
 ########################################################################
 
 """Convert human readable sizes (5MiB, 1.5GB, 700k...) to bytes and back."""
