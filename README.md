@@ -23,15 +23,19 @@ A graphical interface is planned for the future. For now, BZTSplit is command li
 - Python 3.10 or newer
 - Any system that runs Python, including GNU/Linux, macOS and Windows. The test suite is run on Linux, macOS and Windows by the included GitHub Actions workflow. Other systems such as FreeBSD, NetBSD and OpenBSD should work, but are not tested.
 
-## Installation
+## **Option 1: install from PyPI** (adds a `bztsplit` command, and on Windows a `bztsplit.exe`):
 
-**Option 1: install it** (adds a `bztsplit` command, and on Windows a `bztsplit.exe`):
+```
+pip install bztsplit
+```
+
+**Option 2: install from a clone of this repository:**
 
 ```
 pip install .
 ```
 
-**Option 2: run it without installing.** From the project folder:
+**Option 3: run without installing.** From the project folder:
 
 ```
 python3 bztsplit.py [options] path
