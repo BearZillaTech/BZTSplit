@@ -14,11 +14,11 @@
 # You should have received a copy of the GNU General Public License    #
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.#
 #                                                                      #
-# Copyright (C) 2013 by marcomg                                        #
+# Copyright (C) 2026 by BearZillaTech                                  #
 ########################################################################
 
 import argparse
-import libhjsplit
+import libbztsplit
 import libitunitsconversion
 
 try:
@@ -36,12 +36,12 @@ try:
         exit()
 
     if args.join:
-        libhjsplit.join(args.patch, args.output)
+        libbztsplit.join(args.patch, args.output)
     elif args.split:
         if args.weight == None:
             print('Select the weight. Exiting...')
             exit()
-        libhjsplit.split(args.patch, args.output, libitunitsconversion.getBytes(args.weight))
+        libbztsplit.split(args.patch, args.output, libitunitsconversion.getBytes(args.weight))
     else:
         print('Or join or split, decide. Exiting...')
         exit()
