@@ -12,7 +12,7 @@
 # You should have received a copy of the GNU General Public License    #
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.#
 #                                                                      #
-# Copyright (C) 2013 by marcomg                                        #
+# Copyright (C) 2026 by BearZillaTech                                        #
 ########################################################################
 
 import os
